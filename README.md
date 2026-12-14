@@ -1,2 +1,3 @@
 # Block-Blastt
-<img width="1151" height="1077" alt="image" src="https://github.com/user-attachments/assets/51301d31-a16b-4a09-92ad-bcaea5a2b790" />
+<img width="761" height="337" alt="image" src="https://github.com/user-attachments/assets/aa0ae45e-0930-4ebd-bf34-bb69e20bf583" />
+
